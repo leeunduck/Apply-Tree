@@ -8,7 +8,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-pretendard);
   --font-mono: var(--font-geist-mono);
 }
 
@@ -19,8 +19,245 @@
   }
 }
 
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.2;
+}
+
+@layer utilities {
+  /* Regular (400) */
+  .t-r-10 {
+    font-size: 1rem;
+    font-weight: 400;
+  }
+  .t-r-12 {
+    font-size: 1.2rem;
+    font-weight: 400;
+  }
+  .t-r-14 {
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+  .t-r-16 {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .t-r-18 {
+    font-size: 1.8rem;
+    font-weight: 400;
+  }
+  .t-r-20 {
+    font-size: 2rem;
+    font-weight: 400;
+  }
+  .t-r-24 {
+    font-size: 2.4rem;
+    font-weight: 400;
+  }
+  .t-r-28 {
+    font-size: 2.8rem;
+    font-weight: 400;
+  }
+  .t-r-32 {
+    font-size: 3.2rem;
+    font-weight: 400;
+  }
+  .t-r-36 {
+    font-size: 3.6rem;
+    font-weight: 400;
+  }
+  .t-r-40 {
+    font-size: 4rem;
+    font-weight: 400;
+  }
+  .t-r-45 {
+    font-size: 4.5rem;
+    font-weight: 400;
+  }
+  .t-r-50 {
+    font-size: 5rem;
+    font-weight: 400;
+  }
+  .t-r-55 {
+    font-size: 5.5rem;
+    font-weight: 400;
+  }
+  .t-r-60 {
+    font-size: 6rem;
+    font-weight: 400;
+  }
+
+  /* Medium (500) */
+  .t-m-10 {
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  .t-m-12 {
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+  .t-m-14 {
+    font-size: 1.4rem;
+    font-weight: 500;
+  }
+  .t-m-16 {
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+  .t-m-18 {
+    font-size: 1.8rem;
+    font-weight: 500;
+  }
+  .t-m-20 {
+    font-size: 2rem;
+    font-weight: 500;
+  }
+  .t-m-24 {
+    font-size: 2.4rem;
+    font-weight: 500;
+  }
+  .t-m-28 {
+    font-size: 2.8rem;
+    font-weight: 500;
+  }
+  .t-m-32 {
+    font-size: 3.2rem;
+    font-weight: 500;
+  }
+  .t-m-36 {
+    font-size: 3.6rem;
+    font-weight: 500;
+  }
+  .t-m-40 {
+    font-size: 4rem;
+    font-weight: 500;
+  }
+  .t-m-45 {
+    font-size: 4.5rem;
+    font-weight: 500;
+  }
+  .t-m-50 {
+    font-size: 5rem;
+    font-weight: 500;
+  }
+  .t-m-55 {
+    font-size: 5.5rem;
+    font-weight: 500;
+  }
+  .t-m-60 {
+    font-size: 6rem;
+    font-weight: 500;
+  }
+
+  /* Bold (700) */
+  .t-b-10 {
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .t-b-12 {
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+  .t-b-14 {
+    font-size: 1.4rem;
+    font-weight: 700;
+  }
+  .t-b-16 {
+    font-size: 1.6rem;
+    font-weight: 700;
+  }
+  .t-b-18 {
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+  .t-b-20 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  .t-b-24 {
+    font-size: 2.4rem;
+    font-weight: 700;
+  }
+  .t-b-28 {
+    font-size: 2.8rem;
+    font-weight: 700;
+  }
+  .t-b-32 {
+    font-size: 3.2rem;
+    font-weight: 700;
+  }
+  .t-b-36 {
+    font-size: 3.6rem;
+    font-weight: 700;
+  }
+  .t-b-40 {
+    font-size: 4rem;
+    font-weight: 700;
+  }
+  .t-b-45 {
+    font-size: 4.5rem;
+    font-weight: 700;
+  }
+  .t-b-50 {
+    font-size: 5rem;
+    font-weight: 700;
+  }
+  .t-b-55 {
+    font-size: 5.5rem;
+    font-weight: 700;
+  }
+  .t-b-60 {
+    font-size: 6rem;
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  /* =========================
+   * Container (App)
+   * - 내부 페이지(대시보드/보드)용
+   * - max-width: 120rem
+   * ========================= */
+  .container-app {
+    width: min(120rem, 100%);
+    margin-inline: auto;
+    padding-inline: 2.4rem; /* 24px */
+  }
+
+  @media (min-width: 768px) {
+    .container-app {
+      padding-inline: 3.2rem; /* 32px */
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .container-app {
+      padding-inline: 4rem; /* 40px */
+    }
+  }
+
+  /* =========================
+   * Container (Auth)
+   * - 로그인/회원가입 2분할 레이아웃용(풀폭)
+   * ========================= */
+  .container-auth {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  /* =========================
+   * Auth panel
+   * - 우측 폼 영역 폭 고정
+   * ========================= */
+  .auth-panel {
+    width: min(48rem, 100%);
+    margin-inline: auto;
+    padding: 4rem 2.4rem;
+  }
 }
