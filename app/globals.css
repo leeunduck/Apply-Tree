@@ -3,11 +3,24 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Auth UI */
+  --auth-border: #e5e7eb;
+  --auth-brand: #1fa971;
+  --auth-title: #111827;
+  --auth-muted: #6b7280;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Auth UI mapping */
+  --color-auth-border: var(--auth-border);
+  --color-auth-brand: var(--auth-brand);
+  --color-auth-title: var(--auth-title);
+  --color-auth-muted: var(--auth-muted);
+
   --font-sans: var(--font-pretendard);
   --font-mono: var(--font-geist-mono);
 }
