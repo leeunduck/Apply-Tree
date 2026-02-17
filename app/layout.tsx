@@ -30,18 +30,13 @@ export const metadata: Metadata = {
   description: 'ApplyTree app',
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${pretendard.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html
+      lang="ko"
+      className={`${geistSans.variable} ${geistMono.variable} ${pretendard.variable}`}
+    >
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

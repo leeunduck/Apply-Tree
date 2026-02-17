@@ -12,12 +12,12 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 html {
   font-size: 62.5%; /* 1rem = 10px */
@@ -28,6 +28,14 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   line-height: 1.2;
+}
+
+@layer utilities {
+  .auth-illust-bg {
+    background:
+      radial-gradient(80% 70% at 30% 35%, #9ad196 0%, rgba(154, 209, 150, 0) 60%),
+      linear-gradient(135deg, #80b17e 0%, #9ad196 45%, #d0fcc6 100%);
+  }
 }
 
 @layer utilities {
